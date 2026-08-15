@@ -13,26 +13,26 @@ Welcome to the Kiselgram documentation. Kiselgram is a self-hosted, modern messa
 | [Security](security) | Authentication, message encryption, sessions, privacy, admin |
 | [Deployment](deployment) | Production Docker deployment, services, environment variables |
 | [Testing](testing) | Test suite layout and how to run it |
-| [Components](components/index) | Per-component deep dives: chat, groups, channels, stories, calls, premium, bots, admin, extras, files |
+| [Components](index) | Per-component deep dives: chat, groups, channels, stories, calls, premium, bots, admin, extras, files |
 
 ## Component docs
 
-Each platform subsystem has its own page under [`components/`](components/):
+Each platform subsystem has its own page under [`components/`](index):
 
-- [Component map](components/index) — how everything fits together, blueprint layout, helpers
-- [Authentication & Sessions](components/auth-sessions) — register/login, OAuth, QR login, push, session management
-- [Personal Chat & Messages](components/chat) — direct messaging, read receipts, reactions, encryption fields
-- [Groups](components/groups) — membership, roles, invite links, forum topics
-- [Channels](components/channels) — broadcast channels, subscriptions, verification
-- [Stories](components/stories) — 24h media posts, views, likes, reactions, privacy
-- [Calls & Video (WebRTC)](components/calls-video) — 1:1 calls and multi-user video rooms
-- [Premium](components/premium) — plans, RUB pricing, promo codes
-- [Bots](components/bots) — bot apps, commands, webhooks
-- [Admin Panel](components/admin-panel) — moderation, reports, broadcast
-- [Features & Extras](components/features-extras) — polls, pins, forwards, saved, music, search, referrals, settings
-- [Contacts & Profile](components/contacts-profile) — contact book, blocking, reports, profile
-- [Files & Uploads](components/files-uploads) — uploads, downloads, chunked upload, attachments
-- [JSON Serialization](components/json-serialization) — exact JSON shapes the V2 API returns for every core entity
+- [Component map](index) — how everything fits together, blueprint layout, helpers
+- [Authentication & Sessions](auth-sessions) — register/login, OAuth, QR login, push, session management
+- [Personal Chat & Messages](chat) — direct messaging, read receipts, reactions, encryption fields
+- [Groups](groups) — membership, roles, invite links, forum topics
+- [Channels](channels) — broadcast channels, subscriptions, verification
+- [Stories](stories) — 24h media posts, views, likes, reactions, privacy
+- [Calls & Video (WebRTC)](calls-video) — 1:1 calls and multi-user video rooms
+- [Premium](premium) — plans, RUB pricing, promo codes
+- [Bots](bots) — bot apps, commands, webhooks
+- [Admin Panel](admin-panel) — moderation, reports, broadcast
+- [Features & Extras](features-extras) — polls, pins, forwards, saved, music, search, referrals, settings
+- [Contacts & Profile](contacts-profile) — contact book, blocking, reports, profile
+- [Files & Uploads](files-uploads) — uploads, downloads, chunked upload, attachments
+- [JSON Serialization](json-serialization) — exact JSON shapes the V2 API returns for every core entity
 
 ## Quick facts
 

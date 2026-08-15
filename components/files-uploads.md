@@ -8,7 +8,7 @@ Media and file upload/download for chat attachments, stories, avatars and profil
   `hash`, `created_at`.
 - **Attachment** — `id`, `message_id`, `file_upload_id`, `media_type`, `thumbnail_path`,
   `created_at`.
-- Messages reference media via `Message.file_path` / `thumbnail_path` (see [Chat](components/chat)).
+- Messages reference media via `Message.file_path` / `thumbnail_path` (see [Chat](chat)).
 
 ## Backend modules (`app/routes/`)
 

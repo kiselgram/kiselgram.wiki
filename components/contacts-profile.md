@@ -45,6 +45,6 @@ Profile:
 
 ## Notes
 - A blocked user cannot message you; `messages/send` checks `BlockedUser`.
-- Reports feed the admin queue (`/api/admin/reports`, see [Admin Panel](components/admin-panel)).
+- Reports feed the admin queue (`/api/admin/reports`, see [Admin Panel](admin-panel)).
 - `user_id` vs `username` — most endpoints accept the numeric `user_id`; profile lookup uses
   the `username`.
