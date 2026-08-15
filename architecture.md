@@ -160,7 +160,7 @@ JSON API, Bearer-token auth, mounted under `/api.v2/api/...`. Mounted once under
 
 ### Admin (`spav2_admin_bp`)
 
-Served under its own prefix (see [API Reference](/api-reference/) and [Security](/security/)). Admin-only endpoints for users, chats, messages, reports, 2FA, mail, terminal, promos.
+Served under its own prefix (see [API Reference](api-reference) and [Security](security)). Admin-only endpoints for users, chats, messages, reports, 2FA, mail, terminal, promos.
 
 ## Frontend architecture
 

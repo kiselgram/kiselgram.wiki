@@ -115,4 +115,4 @@ Optional coverage report:
 .venv/bin/python -m pytest tests/ -q --cov=app --cov-report=term-missing
 ```
 
-See [Getting Started](/getting-started/) for env setup and [Deployment](/deployment/) for running the same suite in a container.
+See [Getting Started](getting-started) for env setup and [Deployment](deployment) for running the same suite in a container.
